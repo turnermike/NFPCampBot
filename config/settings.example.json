@@ -1,0 +1,32 @@
+{
+  "target_dates": {
+    "start_date": "2025-07-15",
+    "end_date": "2025-07-22", 
+    "flexible_days": 3
+  },
+  "preferences": {
+    "lakes": [
+      "Long Schooner Lake"
+    ],
+    "min_nights": 2,
+    "max_nights": 7,
+    "guests": {
+      "adults": 2,
+      "children": 0,
+      "youth": 0,
+      "senior": 0
+    }
+  },
+  "monitoring": {
+    "check_interval_minutes": 5,
+    "max_checks_per_hour": 10,
+    "notify_immediately": true
+  },
+  "notifications": {
+    "desktop": true,
+    "email": false,
+    "webhook": false,
+    "sound": true,
+    "open_browser": true
+  }
+}
