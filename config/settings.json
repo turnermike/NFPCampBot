@@ -6,7 +6,7 @@
   },
   "preferences": {
     "lakes": [
-      "Long Schooner Lake"
+      "<Your Lake Name With Spaces>"
     ],
     "min_nights": 2,
     "max_nights": 7,
